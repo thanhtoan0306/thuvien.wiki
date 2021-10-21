@@ -1,0 +1,2 @@
+![](https://github.com/SiliconLabs/IoT-Developer-Boot-Camp/wiki/files/ZB-Zigbee-Hands-on-Sending-OnOff-Commands/sending_on_off_commands_working_flow.png)
+![](https://i1-suckhoe.vnecdn.net/2021/10/19/1000-44-jpeg-1634620889-5027-1634621040.jpg?w=300&h=180&q=100&dpr=1&fit=crop&s=DHwy6zr4rr9cPwqNIv50rg)
